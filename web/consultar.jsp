@@ -1,0 +1,52 @@
+<link href="//netdna.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css" rel="stylesheet" id="bootstrap-css">
+<link href="estilo.css" rel="stylesheet">
+
+<script src="//netdna.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+<script src="//code.jquery.com/jquery-1.11.1.min.js"></script>
+<!------ Include the above in your HEAD tag ---------->
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>PRODUTOS</title>
+        
+    </head>
+    <body >
+<form class="form-horizontal" action="lista_consultar.jsp">
+<fieldset>
+
+<!-- Form Name -->
+<legend>CONSULTAR PRODUTOS</legend>
+
+<div class="card">
+    <div class="circle">
+    <img src="bd.png" alt="bd" class="logo" width="250" height="205">
+    </div>
+                
+</div>
+
+<!-- Text input-->
+<div class="form-group">
+  <label class="col-md-4 control-label" for="codigo">Digite o nome para consulta</label>  
+  <div class="col-md-4">
+  <input id="nome" name="nome" placeholder="nome" class="form-control input-md" required="" type="text">
+    
+  </div>
+</div>
+
+<!-- Button -->
+<div class="form-group">
+  <label class="col-md-4 control-label" for="salvar"></label>
+  <div class="col-md-4">
+    <button id="consultar" name="consultar" class="btn btn-primary">Consultar</button>
+  </div>
+  </div>
+
+</fieldset>
+</form>
+
+
+</body>
+</html>
